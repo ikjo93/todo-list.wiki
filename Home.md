@@ -2,13 +2,13 @@
 
 #### 안녕하세요!! 🙋‍♀️🙋‍♂️ 저희는 코드스쿼드 팀 프로젝트 과정 1차 미션(Todo List) 21번 팀입니다!! 👪
 
-+ #### 🎃 BE : Ikjo, Hanse
-+ #### 🎨 FE : Khan, Nick
++ 🎃 BE : Ikjo, Hanse
++ 🎨 FE : Khan, Nick
 
 ### 🔧 프로젝트 역할
 
-+ #### 🎃 BE : DataBase 설계 및 관리, Spring Boot Web App 구현, API 설계, 배포 등
-+ #### 🎨 FE : 
++ 🎃 BE : DataBase 설계 및 관리, Spring Boot Web App 구현, API 설계, 배포 등
++ 🎨 FE : 
 
 ### 🛠 API 명세서
 <a href="https://near-snipe-0de.notion.site/Team-21-Todo-List-API-Description-90ae5b23109149a8b491e5195b449364">API 명세서 확인하기(클릭)</a>
