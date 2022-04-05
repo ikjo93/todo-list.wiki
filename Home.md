@@ -7,7 +7,7 @@
 
 ### 🔧 프로젝트 역할
 
-+ 🎃 BE : 
++ 🎃 BE : DataBase 설계 및 관리, Spring Web App 구현, API 설계, 배포 등
 + 🎨 FE : 
 
 ### 🛠 API 명세서
