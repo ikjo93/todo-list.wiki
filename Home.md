@@ -10,3 +10,5 @@
 + 🎃 BE : 
 + 🎨 FE : 
 
+### 🛠 API 명세서
+<a href="https://near-snipe-0de.notion.site/Team-21-Todo-List-API-Description-90ae5b23109149a8b491e5195b449364">API 명세서 확인하기(클릭)</a>
