@@ -22,13 +22,13 @@
 ---
 
 ### 🛠 백엔드 관련 문서
-<a href="https://near-snipe-0de.notion.site/Team-21-Todo-List-API-Description-90ae5b23109149a8b491e5195b449364">API 명세서 확인하기(클릭)</a><br/>
-<a href="https://near-snipe-0de.notion.site/Team-21-Todo-List-ERD-c65c0ad7a2874a0384ad987bdee21a51">데이터 베이스 ERD 확인하기(클릭)</a><br/>
-<a href="https://near-snipe-0de.notion.site/Team-21-Todo-List-Flow-Chart-bec7380f4ac34d7c954b102866356260">스프링 웹 앱 플로우 차트 확인하기(클릭)</a><br/>
+<a href="https://near-snipe-0de.notion.site/Team-21-Todo-List-API-Description-90ae5b23109149a8b491e5195b449364" target="_blank">API 명세서 확인하기(클릭)</a><br/>
+<a href="https://near-snipe-0de.notion.site/Team-21-Todo-List-ERD-c65c0ad7a2874a0384ad987bdee21a51" target="_blank">데이터 베이스 ERD 확인하기(클릭)</a><br/>
+<a href="https://near-snipe-0de.notion.site/Team-21-Todo-List-Flow-Chart-bec7380f4ac34d7c954b102866356260" target="_blank">스프링 웹 앱 플로우 차트 확인하기(클릭)</a><br/>
 
 ---
 
 ### 👀 구현 결과물(진행 중 🏃‍♂️)
-<a href="https://near-snipe-0de.notion.site/Team-21-Todo-List-70eb32a6e9ac48f8bffb1b6725953fad">현재까지 구현된 결과물 확인하기(클릭)</a><br/>
+<a href="https://near-snipe-0de.notion.site/Team-21-Todo-List-70eb32a6e9ac48f8bffb1b6725953fad" target="_blank">현재까지 구현된 결과물 확인하기(클릭)</a><br/>
 
 ---
