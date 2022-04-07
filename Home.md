@@ -11,7 +11,7 @@
 
 ### 🔧 프로젝트 역할 구성
 
-+ 🎃 BE : DataBase 설계 및 관리, Spring Boot Web App 구현, API 설계, 배포 등
++ 🎃 BE : DataBase 설계 및 관리, Spring Boot Web App 개발, API 설계, 배포, 관련 문서 작성 등
 + 🎨 FE : 
 
 ---
