@@ -17,7 +17,8 @@
   + API 설계
   + 웹 앱 구동 테스트(로컬 환경) 및 배포(AWS)
   + 관련 문서 작성
-+ 🎨 FE : 
++ 🎨 FE
+  + HTML, CSS, Javascript
 
 ---
 
