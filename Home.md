@@ -30,7 +30,7 @@
 
 ---
 
-### 👀 구현 결과물(진행 중 🏃‍♂️)
+### 👀 구현 결과물
 
 + <a href="https://near-snipe-0de.notion.site/Team-21-Todo-List-70eb32a6e9ac48f8bffb1b6725953fad">현재까지 구현된 결과물 확인하기(클릭)</a><br/>
 ※ 새 탭 열기 : CTRL+click (on Windows and Linux) or CMD+click (on MacOS)
