@@ -24,14 +24,14 @@
 
 ### 🛠 백엔드 관련 문서
 
-+ <a href="https://near-snipe-0de.notion.site/Team-21-Todo-List-API-Description-90ae5b23109149a8b491e5195b449364">API 명세서 확인하기(클릭)</a><br/>
-+ <a href="https://near-snipe-0de.notion.site/Team-21-Todo-List-ERD-c65c0ad7a2874a0384ad987bdee21a51">데이터 베이스 ERD 확인하기(클릭)</a><br/>
-+ <a href="https://near-snipe-0de.notion.site/Team-21-Todo-List-Flow-Chart-bec7380f4ac34d7c954b102866356260">스프링 웹 앱 플로우 차트 확인하기(클릭)</a><br/>
++ <a href="https://near-snipe-0de.notion.site/API-Description-6ba3c49fa2eb48fa8dbcef5130be459e">API 명세서 확인하기(클릭)</a><br/>
++ <a href="https://near-snipe-0de.notion.site/DB-ERD-d4036339e79f4e56b12d06ad13a41c32">데이터 베이스 ERD 확인하기(클릭)</a><br/>
++ <a href="https://near-snipe-0de.notion.site/0537fdccd80b4a419573bc6bc354e8fd">스프링 웹 앱 플로우 차트 확인하기(클릭)</a><br/>
 ※ 새 탭 열기 : CTRL+click (on Windows and Linux) or CMD+click (on MacOS)
 
 ---
 
 ### 👀 구현 결과물
 
-+ <a href="https://near-snipe-0de.notion.site/Team-21-Todo-List-70eb32a6e9ac48f8bffb1b6725953fad">구현된 결과물 확인하기(클릭)</a><br/>
++ <a href="https://near-snipe-0de.notion.site/1c6ee977c7a341758672b6ce6afa14f3">구현된 결과물 확인하기(클릭)</a><br/>
 ※ 새 탭 열기 : CTRL+click (on Windows and Linux) or CMD+click (on MacOS)
